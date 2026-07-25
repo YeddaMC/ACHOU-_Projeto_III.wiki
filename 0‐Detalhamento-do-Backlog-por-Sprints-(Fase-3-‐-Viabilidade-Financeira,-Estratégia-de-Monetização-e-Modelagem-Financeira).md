@@ -9,7 +9,7 @@
 | Item | Descrição do Entregável |
 | :---: | :--- |
 | **1** | Planejamento Estratégico e Alinhamento de Visão |
-| **2** | Mapeamento de Pendências do Proj. 2 (Analytics/Looker) |
+| **2** | Mapeamento de Pendências do Proj. 2 (Analytics/Looker/mascara IBGE) |
 | **3** | Estruturação e Priorização do Backlog (Sprints 1 a 8) |
 
 ### 📋 Checklist de Tarefas
