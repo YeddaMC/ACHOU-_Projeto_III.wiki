@@ -41,20 +41,17 @@ $$\text{Pontuação Interna} = \text{Importância Estratégica (1 a 5)} \times \
 Com base no resultado quantitativo e no alinhamento estratégico, selecionam-se os fatores mais relevantes para os cruzamentos:
 
 * **Forças Priorizadas:**
-  * **F1 (Nota 25):** Proposta de valor com atrito zero no modo de operar do comerciante[cite: 1].
-  * **F2 (Nota 25):** Isenção total de taxas e comissões sobre vendas[cite: 1].
-  * **F3 (Nota 20):** Arquitetura técnica escalável em nuvem com custo zero[cite: 1].
+  * **F1 (Nota 25):** Proposta de valor com atrito zero no modo de operar do comerciante.
+  * **F2 (Nota 25):** Isenção total de taxas e comissões sobre vendas.
+  * **F3 (Nota 20):** Arquitetura técnica escalável em nuvem.
 * **Fraquezas Priorizadas:**
-  * **Fr1 (Nota 20):** Ausência de métricas de conversão financeira automática dentro do app[cite: 1].
-  * **Fr2 (Nota 20):** Orçamento restrito de marketing para tração inicial[cite: 1].
+  * **Fr1 (Nota 20):** Ausência de métricas de conversão financeira automática dentro do app.
+  * **Fr2 (Nota 20):** Orçamento restrito de marketing para tração inicial.
 
 ---
 
 ## Referências Teóricas
 
-**Análise do Ambiente Interno, Recursos e Capacidades (VBR):**
-* BARNEY, Jay B. **Gaining and Sustaining Competitive Advantage**. 3. ed. Upper Saddle River: Pearson Prentice Hall, 2007[cite: 8].
-* CERTO, Samuel C. et al. **Administração estratégica: planejamento e implantação de estratégias**. 3. ed. São Paulo: Pearson, 2010[cite: 8].
 
 **Cadeia de Valor:**
-* PORTER, Michael E. **Vantagem Competitiva: criando e sustentando um desempenho superior**. Rio de Janeiro: Campus, 1989[cite: 8].
+* PORTER, Michael E. **Vantagem Competitiva: criando e sustentando um desempenho superior**. Rio de Janeiro: Campus, 1989.
