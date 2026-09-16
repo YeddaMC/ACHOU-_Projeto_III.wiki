@@ -1,8 +1,10 @@
-# PLANO DE NEGÓCIOS - SISTEMA ACHOU!
+# PLANO DE NEGÓCIOS - ACHOU!
 
-[LOGO OU MARCA DO NEGÓCIO]
+<img width="252" height="246" alt="image" src="https://github.com/user-attachments/assets/054e6602-6ef8-415d-b8a3-9cc69288d529" />
 
-[LOGO DO IFPR]
+
+<img width="246" height="246" alt="image" src="https://github.com/user-attachments/assets/2490e18c-86c3-456e-bca3-8dea78d4333d" />
+
 
 **Autores:**
 Mary Ana Carvalhais Carneiro  
@@ -11,8 +13,6 @@ Yedda Maria Carvalhais
 **Organização:**
 ACHOU!  
 
-**Disciplina:** Empreendedorismo  
-**Docente:** Prof. Dr. Roberto Carlos Dalongaro  
 
 Pinhais - PR, Brasil  
 2026  
