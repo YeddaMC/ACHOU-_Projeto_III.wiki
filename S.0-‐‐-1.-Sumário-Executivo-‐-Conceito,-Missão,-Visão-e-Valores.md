@@ -43,7 +43,7 @@ A plataforma ACHOU! consiste em uma solução digital de geolocalização projet
 Promover a inclusão digital e fortalecer a economia de proximidade no Arranjo Produtivo Local (APL) de Pinhais, fornecendo uma ferramenta tecnológica hiperlocal, simples e sem barreiras financeiras ou operacionais, que garanta visibilidade a comerciantes e prestadores de serviços locais, conectando-os diretamente ao consumidor final.
 
 ## 1.4 Visão
-Consolidar-se como a plataforma de inclusão digital e fomento ao comércio e à prestação de serviços locais, democratização do acesso à tecnologia e valorização o pequeno empreendedor de forma sustentável e humanizada.
+Consolidar-se como plataforma de inclusão digital e fomento ao comércio e à prestação de serviços locais, democratização do acesso à tecnologia e valorização o pequeno empreendedor de forma sustentável e humanizada.
 
 ## 1.5 Valores
 * **Inclusão e Acessibilidade:** Eliminar barreiras de usabilidade para comerciantes e consumidores com diferentes níveis de literacia digital.
