@@ -1,24 +1,51 @@
- 1. Sumário Executivo - Conceito, Missão, Visão e Valores
-SUMÁRIO EXECUTIVO
+# PLANO DE NEGÓCIOS - SISTEMA ACHOU!
 
-Resumo dos principais pontos do plano de negócio
+[LOGO OU MARCA DO NEGÓCIO]
 
-O presente plano de negócios apresenta uma plataforma tecnológica hiperlocal desenvolvida para atender às demandas do Arranjo Produtivo Local (APL) do município de Pinhais. O sistema visa integrar comerciantes, prestadores de serviços e consumidores finais por meio de uma solução digital simplificada e isenta de barreiras operacionais ou financeiras. Ao atuar como um catalisador de oportunidades locais, a plataforma promove a visibilidade dos pequenos empreendimentos, otimiza as interações comerciais cotidianas e impulsiona o desenvolvimento econômico sustentável da região.
+[LOGO DO IFPR]
 
-Conceito do negócio
+**Autores:**
+Mary Ana Carvalhais Carneiro  
+Yedda Maria Carvalhais  
 
-O conceito fundamenta-se na criação de um ecossistema digital hiperlocal focado na economia de proximidade e no conceito de Cidades de 15 Minutos. A solução funciona como um diretório e canal direto de conexão entre empreendedores de Pinhais e a comunidade local, eliminando intermediários complexos ou custos abusivos. A ferramenta utiliza fluxos simplificados de comunicação e navegação para garantir a inclusão digital de agentes com diferentes níveis de instrução tecnológica, fortalecendo a rede de comércio e serviços do APL.
+**Organização:**
+ACHOU!  
 
-# Missão 
+**Disciplina:** Empreendedorismo  
+**Docente:** Prof. Dr. Roberto Carlos Dalongaro  
 
-Promover a inclusão digital e fortalecer a economia de proximidade no Arranjo Produtivo Local (APL) de Pinhais, fornecendo uma ferramenta tecnológica hiperlocal, simples e sem barreiras financeiras ou operacionais, que garanta visibilidade a comerciantes e prestadores de serviços locais, conectando-os diretamente ao consumidor final. 
+Pinhais - PR, Brasil  
+2026  
 
-# Visão
+---
 
-Consolidar-se como a plataforma de referência no fomento ao comércio e à prestação de serviços no APL da cidade de Pinhais, democratizando o acesso à tecnologia e valorizando o pequeno empreendedor de forma sustentável e humanizada. 
+## SUMÁRIO
 
-#  Valores
-Inclusão e Acessibilidadde: Eliminar barreiras de usabilidade para comerciantes e consumidores com diferentes níveis de literacia digital.
-Proximidade e Valorização Local: Fortalecer o ecossistema hiperlocal do APL, estimulando a visibilidade dos empreendimentos, o consumo consciente e o conceito de Cidades de 15 Minutos. 
-Simplicidade Operacional: Focar em fluxos diretos que respeitem as ferramentas e a rotina já dominadas pelo empreendedor.
+1. SUMÁRIO EXECUTIVO
+2. ANÁLISE DE MERCADO
+3. PLANO DE MARKETING
+4. PLANO OPERACIONAL
+5. PLANO FINANCEIRO
+6. ANÁLISE ESTRATÉGICA
+7. AVALIAÇÃO DO PLANO
 
+---
+
+# 1. SUMÁRIO EXECUTIVO
+
+## 1.1 Resumo dos Principais Pontos do Plano de Negócio
+O Plano de Negócios da organização ACHOU! estabelece diretrizes operacionais e estratégicas para o desenvolvimento de uma solução tecnológica voltada ao fomento do comércio local no município de Pinhais, Paraná. A proposta visa eliminar lacunas de visibilidade digital enfrentadas por micro e pequenos empreendedores por meio do mapeamento hiperlocal. A viabilidade do projeto fundamenta-se na simplificação dos processos de interação entre oferta e demanda, impulsionando a economia da região e garantindo sustentabilidade operacional.
+
+## 1.2 Conceito do Negócio
+A plataforma ACHOU! consiste em uma solução digital de geolocalização projetada para conectar consumidores aos comerciantes e prestadores de serviços estabelecidos no Arranjo Produtivo Local (APL). O sistema centraliza a divulgação de bens e serviços de bairro, oferecendo uma interface simplificada que reduz custos de intermediação e otimiza o tempo de busca por soluções de proximidade.
+
+## 1.3 Missão do Negócio
+Promover a inclusão digital e fortalecer a economia de proximidade no Arranjo Produtivo Local (APL) de Pinhais, fornecendo uma ferramenta tecnológica hiperlocal, simples e sem barreiras financeiras ou operacionais, que garanta visibilidade a comerciantes e prestadores de serviços locais, conectando-os diretamente ao consumidor final.
+
+## 1.4 Visão
+Consolidar-se como a plataforma de inclusão digital e fomento ao comércio e à prestação de serviços locais, democratização do acesso à tecnologia e valorização o pequeno empreendedor de forma sustentável e humanizada.
+
+## 1.5 Valores
+* **Inclusão e Acessibilidade:** Eliminar barreiras de usabilidade para comerciantes e consumidores com diferentes níveis de literacia digital.
+* **Proximidade e Valorização Local:** Fortalecer o ecossistema hiperlocal do APL, estimulando a visibilidade dos empreendimentos, o consumo consciente e o conceito de Cidades de 15 Minutos.
+* **Simplicidade Operacional:** Focar em fluxos diretos que respeitem as ferramentas e a rotina já dominadas pelo empreendedor.
