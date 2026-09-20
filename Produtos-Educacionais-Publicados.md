@@ -1,0 +1,7 @@
+# Produtos Educacionais Publicados
+
+Título | Tipo | Link
+-- | -- | --
+PDF da Cerimônia de Review das Sprints usando o Projects do GitHub | Tutorial | https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_GTI_IFPR/wiki/TUTORIAL--%E2%80%90-PDF-DA-CERIMONIA-DE-REVIEW-DAS-SPRINTS-USANDO-O-PROJECTS-DO-GITHUB<br><br>Guia prático em 5 etapas para padronizar registros diários (Dailies), organizar tarefas via Kanban/Issues e gerar um relatório final consolidado em PDF para auditoria de Sprints no GitHub.
+Guia de Deploy: Expo Web - Cloudflare Pages via GitHub Actions | Tutorial | https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_GTI_IFPR/wiki/SPRINT-5-_-Guia-de-Deploy:-Expo-Web---Cloudflare-Pages-via-GitHub-Actions<br><br>Passo a passo completo para configurar a integração contínua (CI/CD) de um aplicativo Expo Web, incluindo a injeção de variáveis de ambiente (Firebase e Cloudinary) e deploy automático no Cloudflare Pages.
+PORTFOLIO-4.0-INTRODUÇAO A ORGANIZAÇAO DE PROJETOS E VISIBILIDADE COM GITHUB | Mini curso | Apostila: https://yeddamc.github.io/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB/<br>Repositório: https://github.com/YeddaMC/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB<br><br>Material instrucional do mini curso SciTec abordando conceitos e práticas para a organização eficiente de projetos e estratégias para aumentar a visibilidade profissional através do GitHub.
