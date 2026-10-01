@@ -6,9 +6,9 @@ Esta página reúne a documentação, recursos didáticos e evidências de execu
 
 ## 🔗 1. Links Oficiais do Projeto
 
-- **📦 Repositório do Workshop:** [Acessar Repositório no GitHub](https://github.com/YeddaMC/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB)
-- **🌐 Introduçao e Tutorial (GitHub Pages):** [Acessar Site do Minicurso](https://yeddamc.github.io/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB/index.html)
-
+- **📦 Repositório do Workshop:** [Acessar Repositório](https://github.com/YeddaMC/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB)
+- **🌐 Tutorial Interativo (GitHub Pages):** [Acessar Site do Minicurso](https://yeddamc.github.io/VI_SciTec-PORTFOLIO_4.0-INTRODUCAO_A_ORGANIZACAO_DE_PROJETOS_E_VISIBILIDADE_COM_GITHUB/index.html)
+- **📄 Relato de Experiência:** [Acessar Relatório](https://github.com/YeddaMC/ACHOU-_Projeto_III/wiki/%23-VI-SCITEC-%E2%80%90-RELATO-DE-EXPERI%C3%8ANCIA-DE-A%C3%87%C3%83O-DE-EXTENS%C3%83O)
 ---
 
 ## 📚 2. Estrutura da Apostila e Conteúdo Programático
