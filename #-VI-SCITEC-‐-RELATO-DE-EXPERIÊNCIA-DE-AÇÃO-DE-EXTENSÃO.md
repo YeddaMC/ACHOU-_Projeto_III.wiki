@@ -13,9 +13,9 @@
 ---
 
 ### Introdução
-Muitos estudantes e profissionais desenvolvem trabalhos de grande valor ao longo da sua formação, mas enfrentam o desafio da invisibilidade da sua produção. Os projetos desenvolvidos frequentemente ficam restritos a diretórios locais ou pastas desorganizadas de armazenamento em nuvem. Quando questionados em entrevistas de emprego, seleções de estágio ou oportunidades de networking, esses indivíduos encontram dificuldades para demonstrar na prática suas competências, gerando a falsa impressão de ausência de experiências práticas.
-
+Muitos estudantes e profissionais desenvolvem trabalhos que são registros valiosos da construção das suas habilidades técnicas ao longo da sua formação, mas enfrentam o desafio da invisibilidade da sua produção. Os projetos desenvolvidos frequentemente ficam restritos a diretórios locais ou pastas de armazenamento em nuvem. Quando questionados em entrevistas de emprego, seleções de estágio ou oportunidades de networking, esses indivíduos podem encontrar dificuldades para demonstrar suas competências, gerando a falsa impressão de ausência de experiências práticas.
 Para mitigar essa lacuna, desenvolvemos o minicurso "Portfólio 4.0: Introdução à Organização de Projetos e Visibilidade com GitHub" como uma ação de extensão durante o VI SciTec no IFPR Campus Pinhais. O foco central da nossa ação foi transformar trabalhos acadêmicos e projetos pessoais em uma vitrine digital visível, interativa e estruturada, adotando os padrões de mercado.
+
 
 ---
 
